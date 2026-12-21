@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IIR — إضافة الدخول على بوابات التأمين</title>
+<style>
+  :root { color-scheme: light dark; --brand:#13497f; --accent:#1fa3b5; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; background: Canvas; color: CanvasText;
+         display:flex; min-height:100vh; align-items:center; justify-content:center; }
+  main { max-width: 560px; padding: 32px 24px; }
+  header { text-align:center; }
+  img { width: 88px; height: 88px; border-radius: 20px; }
+  h1 { font-size: 1.5rem; margin: 16px 0 4px; }
+  p { line-height: 1.8; margin: 8px 0; opacity: .9; }
+  a.btn { display:block; margin: 24px 0 12px; padding: 16px; border-radius: 14px; background: var(--brand); color:#fff;
+          text-align:center; text-decoration:none; font-size:1.15rem; font-weight:600; }
+  ol { line-height:2; padding-inline-start: 1.3em; }
+  code { direction:ltr; unicode-bidi:isolate; background: color-mix(in srgb, CanvasText 10%, transparent);
+         padding: 2px 6px; border-radius: 6px; user-select: all; }
+  .note { border-inline-start: 4px solid var(--accent); padding: 8px 12px; margin-top: 16px;
+          background: color-mix(in srgb, var(--accent) 10%, transparent); border-radius: 8px; }
+  small { opacity:.7; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="IIR">
+    <h1>إضافة IIR لبوابات التأمين</h1>
+    <p>بتخلّي الدكتور يدخل على بوابة شركة التأمين بحساب الصيدلية بضغطة واحدة من التطبيق، من غير ما يشوف كلمة السر.</p>
+  </header>
+  <a class="btn" href="iir-extension.zip" download>تحميل الإضافة</a>
+  <p><b>التثبيت مرة واحدة بس، على كمبيوتر أو لاب (كروم أو إيدج):</b></p>
+  <ol>
+    <li>دوس «تحميل الإضافة» فوق، واستنى لما الملف ينزل.</li>
+    <li>افتح التنزيلات، ودوس كليك يمين على الملف ← <b>استخراج الكل</b> (Extract All) ← <b>استخراج</b>.</li>
+    <li>انقل الفولدر اللي طلع لمكان ثابت (مثلاً «المستندات») و<b>ماتمسحوش بعد كده</b>.</li>
+    <li>افتح كروم واكتب في خانة العنوان: <code>chrome://extensions</code> ودوس إنتر.<br>
+        (لو بتستخدم إيدج اكتب: <code>edge://extensions</code>)</li>
+    <li>شغّل <b>وضع مطوّر البرامج</b> (Developer mode) — زرار صغير فوق على الجنب.</li>
+    <li>دوس <b>تحميل الإضافة غير المضغوطة</b> (Load unpacked) واختار الفولدر اللي فكّيته.</li>
+    <li>هتظهر «IIR — دخول بوابات التأمين». كده خلصت ✅</li>
+  </ol>
+  <p><b>الاستخدام:</b> افتح التطبيق من الكمبيوتر، وفي القراءة الآلية للروشتة دوس «افتح» جنب اسم الشركة. البوابة هتفتح في صفحة جديدة وتدخل لوحدها.</p>
+  <div class="note">
+    لو ظهرت رسالة إن الإضافات بوضع المطوّر ممكن تكون خطر، دوس إغلاق — دي رسالة عادية لأي إضافة مش من المتجر.<br>
+    لو البوابة ماتدخلتش لوحدها، ارجع للتطبيق ودوس على اسم الشركة تاني (كل ضغطة صالحة مرة واحدة ولمدة دقيقتين).
+  </div>
+  <p><small>الإضافة مابتشتغلش إلا على صفحة الدخول اللي فتحها التطبيق، وكل دخول بيتسجّل.</small></p>
+</main>
+</body>
+</html>
